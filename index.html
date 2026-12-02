@@ -112,6 +112,12 @@
         .ticker-track:hover { animation-play-state: paused; }
         .ticker-group { display: flex; flex-shrink: 0; align-items: center; gap: 44px; padding-right: 44px; white-space: nowrap; }
         .ticker-group span + span::before { content: "\2022"; margin-right: 44px; color: var(--accent-neon); }
+        /* Banner: static and centered so the whole offer is always readable */
+        .holiday-banner.ticker { padding: 12px 16px; text-align: center; }
+        .holiday-banner .ticker-track { animation: none; width: 100%; display: block; }
+        .holiday-banner .ticker-group { flex-wrap: wrap; flex-shrink: 1; justify-content: center; white-space: normal; gap: 4px 22px; padding: 0; width: 100%; }
+        .holiday-banner .ticker-dup { display: none; }
+        .holiday-banner .ticker-group span + span::before { display: none; }
         .holiday-banner a { color: var(--accent-cyber); }
         @keyframes ticker-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
         @media (prefers-reduced-motion: reduce) {
@@ -773,6 +779,35 @@
         <p class="examples-note">These are sample businesses we built to show what is possible. Each one opens in a new tab.</p>
     </section>
 
+    <style>
+        .backoffice-section { max-width: 1000px; margin: 0 auto; padding: 20px 20px 60px; text-align: center; position: relative; z-index: 1; }
+        .backoffice-box { background: var(--bg-card); border: 2px dashed rgba(69, 243, 255, 0.3); border-radius: 16px; padding: 44px 28px; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4); }
+        .backoffice-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px; margin: 30px 0; text-align: left; }
+        .backoffice-step { background: var(--bg-secondary); border: 1px solid var(--border-glow); border-radius: 12px; padding: 18px; }
+        .backoffice-step b { display: block; color: var(--accent-cyber); font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.1em; margin-bottom: 6px; }
+        .backoffice-step span { color: #cbd5e1; font-size: 14px; line-height: 1.5; }
+        .backoffice-actions { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+        .backoffice-note { font-size: 13px; color: var(--text-muted); margin-top: 20px; }
+    </style>
+    <!-- UNIVERSAL BACK OFFICE DEMO: one shared Airtable base, read-only links -->
+    <section class="backoffice-section" id="backoffice">
+        <div class="backoffice-box">
+            <span class="architecture-tag">// See How You Control It</span>
+            <h2 class="architecture-title">One Simple Backoffice. Zero Coding Required.</h2>
+            <p class="plans-sub" style="margin-bottom:0;">Whether you sell digital downloads, baked goods, or coaching calls, you update your prices, photos, and availability from one simple spreadsheet on your phone or laptop.</p>
+            <div class="backoffice-steps">
+                <div class="backoffice-step"><b>STEP 1</b><span>Change a row in your spreadsheet: a price, a photo, or a Sold Out label.</span></div>
+                <div class="backoffice-step"><b>STEP 2</b><span>Your website updates to match. No code and no developer.</span></div>
+                <div class="backoffice-step"><b>STEP 3</b><span>Requests from your site land in the same place, and you own all of it.</span></div>
+            </div>
+            <div class="backoffice-actions">
+                <a href="https://airtable.com/appdIWVkRiOJcfP3x/shrpBItrtt4FzBECo" target="_blank" rel="noopener noreferrer" class="shop-cta-btn" style="display:inline-block;">See a Sample Items List</a>
+                <a href="https://airtable.com/appdIWVkRiOJcfP3x/shruH2M4vBtJ6Tfxr" target="_blank" rel="noopener noreferrer" class="demo-btn">See Live Requests</a>
+            </div>
+            <p class="backoffice-note">Read-only view with made-up sample data. Send a test request on the bakery or coaching example above, then watch it appear in Live Requests.</p>
+        </div>
+    </section>
+
     <!-- 3 Focus Pillars -->
     <section class="pillars-section">
         <div class="pillars-grid">
@@ -882,7 +917,7 @@
                     <tr><td>Back office</td><td>You set it up</td><td>We set it up in your accounts</td><td>Built for how you work</td></tr>
                     <tr><td>Pages</td><td>The template's pages</td><td>The template's pages</td><td>Up to 5 (extra pages $80 each)</td></tr>
                     <tr><td>Payhip store</td><td>Not offered</td><td>Basic store +$250, or full store +$500</td><td>Full store, +$500 ($3,000 total)</td></tr>
-                    <tr><td>Support</td><td>2 free check-ins in 30 days</td><td>Support form</td><td>14 free days, then optional care plans</td></tr>
+                    <tr><td>Support</td><td>2 free check-ins in 30 days</td><td>Support form, plus 2 free check-ins in 30 days</td><td>14 free days, then optional care plans</td></tr>
                     <tr><td>How to start</td><td>Buy now</td><td>Buy now</td><td>Apply first</td></tr>
                     <tr>
                         <td></td>
@@ -1211,4 +1246,3 @@
     </script>
 </body>
 </html>
-
