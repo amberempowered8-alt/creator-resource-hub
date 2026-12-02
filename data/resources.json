@@ -103,28 +103,28 @@
         ],
         "Cover Image": [
           {
-            "id": "attO8ZlUMKxSYjtFW",
-            "width": 1080,
-            "height": 1920,
-            "url": "data/images/attO8ZlUMKxSYjtFW.png",
-            "filename": "arizona-cottage-food-checklist-cover-2.png",
-            "size": 283486,
+            "id": "attdjDTAUFiE7eZNs",
+            "width": 1600,
+            "height": 900,
+            "url": "data/images/attdjDTAUFiE7eZNs.png",
+            "filename": "cottage-food-cover.png",
+            "size": 482164,
             "type": "image/png",
             "thumbnails": {
               "small": {
-                "url": "data/images/attO8ZlUMKxSYjtFW.png",
-                "width": 20,
+                "url": "data/images/attdjDTAUFiE7eZNs.png",
+                "width": 64,
                 "height": 36
               },
               "large": {
-                "url": "data/images/attO8ZlUMKxSYjtFW.png",
-                "width": 512,
-                "height": 910
+                "url": "data/images/attdjDTAUFiE7eZNs.png",
+                "width": 910,
+                "height": 512
               },
               "full": {
-                "url": "data/images/attO8ZlUMKxSYjtFW.png",
-                "width": 1080,
-                "height": 1920
+                "url": "data/images/attdjDTAUFiE7eZNs.png",
+                "width": 1600,
+                "height": 900
               }
             }
           }
