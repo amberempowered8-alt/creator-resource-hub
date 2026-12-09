@@ -1,0 +1,16 @@
+name: GrowthPilot SEO & GEO Audit
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: GrowthPilot – Autonomous SEO, GEO/AEO, CRO & Marketing Auditor
+        uses: codesphere-u/growthpilot@v1.4.4
