@@ -1,0 +1,38 @@
+{
+  "records": [
+    {
+      "id": "recesMkS8E1WnB4j5",
+      "createdTime": "2026-09-29T18:22:07.000Z",
+      "fields": {
+        "Icon": "💫",
+        "Status": "Published",
+        "Price": "$55",
+        "Service Name": "Classic Gel",
+        "Description": "Long-wear gel polish on your natural nail. Glossy, chip-resistant, done in under an hour."
+      }
+    },
+    {
+      "id": "recjZbuDxShGIqycP",
+      "createdTime": "2026-09-29T18:22:07.000Z",
+      "fields": {
+        "Icon": "🎨",
+        "Status": "Published",
+        "Price": "from $20",
+        "Service Name": "Custom Nail Art",
+        "Description": "Hand-painted designs, chrome, cat-eye, 3D charms. Bring a photo or let's dream one up together."
+      }
+    },
+    {
+      "id": "recoEk7QL6avesG6e",
+      "createdTime": "2026-09-29T18:22:07.000Z",
+      "fields": {
+        "Featured": true,
+        "Icon": "💅",
+        "Status": "Published",
+        "Price": "$95",
+        "Service Name": "Sculpted Extension Set",
+        "Description": "Hand-sculpted gel extensions built to your exact length and shape. No tips, no lifting."
+      }
+    }
+  ]
+}

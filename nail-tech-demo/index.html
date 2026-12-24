@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glossed &amp; Gilded Nails (Demo) | Nail Tech Website by AE9-Labs</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Demo site. A scroll-driven nail tech website you can own outright, built by AE9-Labs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Scroll progress bar (fills as you scroll the page) -->
+<div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+
+<div class="demo-bar">Demo site by <a href="https://amber-empowered.com/">AE9-Labs</a>. This is a made-up nail studio. All names, numbers and reviews are samples.</div>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="site-header">
+  <div class="header-inner">
+    <a href="#" class="logo" id="nav-business-name">Glossed &amp; Gilded</a>
+    <nav class="nav" id="main-nav">
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#book">Book</a>
+    </nav>
+    <a href="#book" class="btn btn-primary header-cta" id="header-cta">Book Now</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <div class="sparkle-field" id="sparkle-field" aria-hidden="true"></div>
+  <div class="hero-inner" id="hero-inner">
+    <p class="eyebrow hero-fade" style="--d:.05s">✧ nail artist &amp; gel specialist ✧</p>
+    <h1 class="hero-headline" id="hero-headline">
+      <span class="line"><span>Glossy sets.</span></span>
+      <span class="line"><span>Glitter that stays.</span></span>
+      <span class="line"><span class="accent-text">Zero chips.</span></span>
+    </h1>
+    <p class="hero-subtext hero-fade" id="hero-subtext" style="--d:.55s">Hand-sculpted extensions, hand-painted art, and gel that actually lasts three weeks. Booked in under a minute.</p>
+    <div class="hero-actions hero-fade" style="--d:.7s">
+      <a href="#book" class="btn btn-primary btn-lg">Book Your Appointment</a>
+      <a href="#gallery" class="btn btn-ghost btn-lg">See the Work</a>
+    </div>
+    <div class="trust-card hero-fade" id="trust-card" style="--d:.85s">
+      <div class="trust-item"><span class="trust-num">5+ yrs</span><span class="trust-label">experience</span></div>
+      <div class="trust-item"><span class="trust-num">Licensed</span><span class="trust-label">&amp; insured</span></div>
+      <div class="trust-item"><span class="trust-num">Hospital-grade</span><span class="trust-label">sanitizing</span></div>
+      <div class="trust-item"><span class="trust-num">500+</span><span class="trust-label">sets done</span></div>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"><span></span>scroll</div>
+</section>
+
+<!-- ============ CREDENTIALS STRIP (rolling marquee) ============ -->
+<section class="cred-strip" aria-label="Credentials">
+  <div class="cred-track">
+    <div class="cred-group">
+      <span>💅 State-licensed nail technician</span>
+      <span>🧼 Single-use &amp; sanitized tools</span>
+      <span>✨ Non-toxic, 10-free polish</span>
+      <span>📍 Private, appointment-only studio</span>
+    </div>
+    <div class="cred-group" aria-hidden="true">
+      <span>💅 State-licensed nail technician</span>
+      <span>🧼 Single-use &amp; sanitized tools</span>
+      <span>✨ Non-toxic, 10-free polish</span>
+      <span>📍 Private, appointment-only studio</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ THE ANATOMY OF A SET (pinned scroll story) ============ -->
+<!-- As the visitor scrolls, the nail builds itself one step at a time. -->
+<section class="anatomy" id="anatomy">
+  <div class="anatomy-sticky">
+    <div class="anatomy-inner">
+      <div class="anatomy-visual" aria-hidden="true">
+        <svg class="nail-svg" viewBox="0 0 200 360" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <clipPath id="nail-clip">
+              <path d="M100 14 C128 34 150 80 152 130 L152 250 C152 278 130 296 100 296 C70 296 48 278 48 250 L48 130 C50 80 72 34 100 14 Z"/>
+            </clipPath>
+            <linearGradient id="polish-grad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#FF4FA1"/>
+              <stop offset=".55" stop-color="#C2185B"/>
+              <stop offset="1" stop-color="#8E1245"/>
+            </linearGradient>
+            <linearGradient id="chrome-grad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#FFFFFF" stop-opacity=".95"/>
+              <stop offset=".5" stop-color="#B983FF" stop-opacity=".85"/>
+              <stop offset="1" stop-color="#FFD6E8" stop-opacity=".9"/>
+            </linearGradient>
+            <linearGradient id="gloss-grad" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+              <stop offset=".5" stop-color="#fff" stop-opacity=".85"/>
+              <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+
+          <!-- finger -->
+          <rect class="finger" x="34" y="120" width="132" height="280" rx="66"/>
+          <!-- natural nail -->
+          <path class="nail-natural" d="M100 14 C128 34 150 80 152 130 L152 250 C152 278 130 296 100 296 C70 296 48 278 48 250 L48 130 C50 80 72 34 100 14 Z"/>
+
+          <g clip-path="url(#nail-clip)">
+            <!-- 02 base coat -->
+            <rect class="nail-base" x="0" y="0" width="200" height="360"/>
+            <!-- 03 color (fills bottom to top) -->
+            <rect class="nail-color" x="40" y="10" width="120" height="290"/>
+            <!-- 04 art: chrome tip + gold dots -->
+            <g class="nail-art">
+              <path d="M40 10 L160 10 L160 96 C130 120 70 120 40 96 Z" fill="url(#chrome-grad)"/>
+              <circle class="dot" cx="100" cy="150" r="7" fill="#FFE29A"/>
+              <circle class="dot" cx="80" cy="178" r="4.5" fill="#FFE29A"/>
+              <circle class="dot" cx="120" cy="178" r="4.5" fill="#FFE29A"/>
+              <circle class="dot" cx="100" cy="204" r="3" fill="#FFFFFF"/>
+            </g>
+            <!-- 05 top coat shine -->
+            <rect class="nail-gloss" x="66" y="40" width="22" height="200" rx="11" fill="url(#gloss-grad)"/>
+          </g>
+
+          <!-- 01 prep: cuticle line draws in -->
+          <path class="nail-cuticle" d="M52 262 C66 302 134 302 148 262"/>
+          <path class="nail-outline" d="M100 14 C128 34 150 80 152 130 L152 250 C152 278 130 296 100 296 C70 296 48 278 48 250 L48 130 C50 80 72 34 100 14 Z"/>
+        </svg>
+        <div class="step-dots" id="step-dots"><span></span><span></span><span></span><span></span><span></span></div>
+      </div>
+
+      <div class="anatomy-copy">
+        <p class="eyebrow">the anatomy of a set</p>
+        <h2 class="section-title">Five steps. Zero shortcuts.</h2>
+        <ol class="step-list">
+          <li class="step active"><span class="step-num">01</span><div><h3>Prep</h3><p>Cuticle care, shaping, and a gentle buff so color grips and nothing lifts.</p></div></li>
+          <li class="step"><span class="step-num">02</span><div><h3>Base Coat</h3><p>A strengthening base that bonds to your natural nail and protects it.</p></div></li>
+          <li class="step"><span class="step-num">03</span><div><h3>Color</h3><p>Two thin, even coats of gel cured for rich color that stays put.</p></div></li>
+          <li class="step"><span class="step-num">04</span><div><h3>Art</h3><p>Chrome, charms, cat-eye, or hand-painted details. This is where your set becomes yours.</p></div></li>
+          <li class="step"><span class="step-num">05</span><div><h3>Top Coat</h3><p>A glass-like finish that seals everything in for three chip-free weeks.</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="services" id="services">
+  <div class="section-inner">
+    <p class="eyebrow center reveal">the menu</p>
+    <h2 class="section-title center reveal" style="--delay:.08s">Pick Your Set</h2>
+    <p class="section-sub center reveal" style="--delay:.16s">Every service starts with a full prep: cuticle care, shaping, and a hand massage. No shortcuts.</p>
+    <div class="services-grid" id="services-grid">
+      <p class="loading">Loading services…</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY (scroll down = slides sideways) ============ -->
+<section class="gallery" id="gallery">
+  <div class="gallery-pin">
+    <div class="gallery-head">
+      <p class="eyebrow">recent sets</p>
+      <h2 class="section-title">A Little Eye Candy</h2>
+    </div>
+    <div class="gallery-track" id="gallery-grid">
+      <p class="loading">Loading gallery…</p>
+    </div>
+    <p class="gallery-note">Sample artwork. On your site, these are photos of your own sets.</p>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS (cards stack as you scroll) ============ -->
+<section class="testimonials" id="reviews">
+  <div class="section-inner">
+    <p class="eyebrow center reveal">what clients say</p>
+    <h2 class="section-title center reveal" style="--delay:.08s">Worth The Wait List</h2>
+    <p class="section-sub center reveal" style="--delay:.16s">Sample reviews. Your site shows real ones from your own clients.</p>
+    <div class="testimonial-stack" id="testimonial-grid">
+      <p class="loading">Loading testimonials…</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BOOKING ============ -->
+<section class="booking" id="book">
+  <div class="section-inner">
+    <p class="eyebrow center reveal">let's get you in</p>
+    <h2 class="section-title center reveal" style="--delay:.08s">Book Your Appointment</h2>
+    <p class="section-sub center reveal" style="--delay:.16s">Pick your set and your date. Then see where your request lands.</p>
+    <div class="booking-embed-wrap demo-book reveal" style="--delay:.24s">
+      <a class="btn btn-primary btn-lg" href="https://airtable.com/appdIWVkRiOJcfP3x/pag2DJHO3oQHPw7Vx/form" target="_blank" rel="noopener noreferrer">Open the booking form</a>
+      <p>Demo form: please use a made-up name and no real contact info.</p>
+      <p><a class="demo-link" href="https://airtable.com/appdIWVkRiOJcfP3x/shruH2M4vBtJ6Tfxr" target="_blank" rel="noopener noreferrer">See your request land in the back office &rarr;</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand" id="footer-business-name">Glossed &amp; Gilded</div>
+    <div class="footer-info">
+      <span id="footer-phone">(555) 555-0134</span>
+      <span id="footer-hours">Tue–Sat, 10am–6pm</span>
+      <span id="footer-area">Your Town, ST</span>
+    </div>
+    <p class="footer-cta"><a class="btn btn-primary" href="https://amber-empowered.com/#plans">Get a site like this</a></p>
+    <p class="footer-note">Website by <a href="https://amber-empowered.com/">AE9-Labs</a>. You own the code and your data, with no monthly platform fees.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+{
+  "records": [
+    {
+      "id": "demo1",
+      "fields": {
+        "Caption": "Chrome French",
+        "Status": "Published",
+        "Photo": [
+          {
+            "url": "images/chrome-french.svg"
+          }
+        ]
+      }
+    },
+    {
+      "id": "demo2",
+      "fields": {
+        "Caption": "Cat-Eye Galaxy",
+        "Status": "Published",
+        "Photo": [
+          {
+            "url": "images/cat-eye-galaxy.svg"
+          }
+        ]
+      }
+    },
+    {
+      "id": "demo3",
+      "fields": {
+        "Caption": "Milky Almond",
+        "Status": "Published",
+        "Photo": [
+          {
+            "url": "images/milky-almond.svg"
+          }
+        ]
+      }
+    },
+    {
+      "id": "demo4",
+      "fields": {
+        "Caption": "3D Charm Set",
+        "Status": "Published",
+        "Photo": [
+          {
+            "url": "images/3d-charm-set.svg"
+          }
+        ]
+      }
+    },
+    {
+      "id": "demo5",
+      "fields": {
+        "Caption": "Glazed Donut",
+        "Status": "Published",
+        "Photo": [
+          {
+            "url": "images/glazed-donut.svg"
+          }
+        ]
+      }
+    },
+    {
+      "id": "demo6",
+      "fields": {
+        "Caption": "Hand-Painted Florals",
+        "Status": "Published",
+        "Photo": [
+          {
+            "url": "images/hand-painted-florals.svg"
+          }
+        ]
+      }
+    }
+  ]
+}
