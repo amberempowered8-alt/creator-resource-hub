@@ -140,6 +140,12 @@ function updateAnatomy() {
     els.anatomy.style.setProperty(`--s-${name}`, clamp((p - i * 0.2) / 0.2).toFixed(3));
   });
   const active = Math.min(4, Math.floor(p * 5));
+  const hint = document.getElementById('nail-hint');
+  if (hint) {
+    const finished = Math.floor(p * 5 + 0.1);
+    const text = finished === 0 ? 'Tap the nail to start your set' : NAIL_HINTS[Math.min(5, finished) - 1];
+    if (hint.textContent !== text) hint.textContent = text;
+  }
   if (active !== lastActiveStep) {
     els.steps.forEach((step, i) => {
       step.classList.toggle('active', i === active);
@@ -149,6 +155,33 @@ function updateAnatomy() {
     lastActiveStep = active;
   }
 }
+
+// ---------- Click or tap to build the nail (scrolling still works too) ----------
+const NAIL_HINTS = ['Tap for base coat', 'Tap for color', 'Tap for art', 'Tap for top coat', 'Tap to start over'];
+function goToStep(i) {
+  const top = els.anatomy.getBoundingClientRect().top + window.scrollY;
+  const travel = els.anatomy.offsetHeight - window.innerHeight;
+  // stop just before the next step begins, so this one shows finished
+  const p = i < 0 ? 0 : (i + 0.97) * 0.2 * 0.9;
+  window.scrollTo({ top: top + travel * p, behavior: 'smooth' });
+}
+(function nailTaps() {
+  const nail = document.getElementById('nail-tap');
+  if (!nail || !els.anatomy) return;
+  if (REDUCED_MOTION) { nail.disabled = true; return; } // the finished set is already showing
+  nail.addEventListener('click', () => {
+    const p = clamp(sectionProgress(els.anatomy) / 0.9);
+    const finished = Math.floor(p * 5 + 0.1); // how many steps are already done
+    goToStep(finished >= 5 ? 0 : finished);
+  });
+  els.steps.forEach((step, i) => {
+    const h = step.querySelector('h3');
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'step-btn'; b.textContent = h.textContent;
+    b.addEventListener('click', () => goToStep(i));
+    h.textContent = ''; h.appendChild(b);
+  });
+})();
 
 let galleryTravel = 0;
 function sizeGallery() {

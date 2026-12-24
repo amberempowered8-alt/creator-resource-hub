@@ -83,8 +83,9 @@
 <section class="anatomy" id="anatomy">
   <div class="anatomy-sticky">
     <div class="anatomy-inner">
-      <div class="anatomy-visual" aria-hidden="true">
-        <svg class="nail-svg" viewBox="0 0 200 360" xmlns="http://www.w3.org/2000/svg">
+      <div class="anatomy-visual">
+        <button class="nail-tap" id="nail-tap" type="button">
+        <svg class="nail-svg" aria-hidden="true" viewBox="0 0 200 360" xmlns="http://www.w3.org/2000/svg">
           <defs>
             <clipPath id="nail-clip">
               <path d="M100 14 C128 34 150 80 152 130 L152 250 C152 278 130 296 100 296 C70 296 48 278 48 250 L48 130 C50 80 72 34 100 14 Z"/>
@@ -132,12 +133,15 @@
           <path class="nail-cuticle" d="M52 262 C66 302 134 302 148 262"/>
           <path class="nail-outline" d="M100 14 C128 34 150 80 152 130 L152 250 C152 278 130 296 100 296 C70 296 48 278 48 250 L48 130 C50 80 72 34 100 14 Z"/>
         </svg>
-        <div class="step-dots" id="step-dots"><span></span><span></span><span></span><span></span><span></span></div>
+        <span class="nail-hint" id="nail-hint">Tap the nail to start your set</span>
+        </button>
+        <div class="step-dots" id="step-dots" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
       </div>
 
       <div class="anatomy-copy">
         <p class="eyebrow">the anatomy of a set</p>
         <h2 class="section-title">Five steps. Zero shortcuts.</h2>
+        <p class="anatomy-how">Tap the nail<span class="how-steps">, pick a step</span> or just keep scrolling.</p>
         <ol class="step-list">
           <li class="step active"><span class="step-num">01</span><div><h3>Prep</h3><p>Cuticle care, shaping, and a gentle buff so color grips and nothing lifts.</p></div></li>
           <li class="step"><span class="step-num">02</span><div><h3>Base Coat</h3><p>A strengthening base that bonds to your natural nail and protects it.</p></div></li>
